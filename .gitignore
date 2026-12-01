@@ -1,0 +1,25 @@
+# Android / Gradle
+**/build/
+**/.gradle/
+**/.cxx/
+**/.idea/
+**/.DS_Store
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+
+# APK/AAB outputs
+*.apk
+*.aab
+
+# Keystore / secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# OS/editor
+Thumbs.db
+.vscode/
+*.log

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(tonekit_native CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(tonekit_native SHARED native_bridge.cpp)
+target_compile_options(tonekit_native PRIVATE -O2 -ffast-math)

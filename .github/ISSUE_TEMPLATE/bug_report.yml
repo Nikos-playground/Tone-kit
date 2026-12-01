@@ -1,0 +1,77 @@
+name: Hata bildirimi
+description: ToneKit ile ilgili bir hatayı bildirin
+title: "[Hata]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lütfen güvenlik açıklarını buraya yazmayın; `SECURITY.md` dosyasına bakın.
+  - type: input
+    id: version
+    attributes:
+      label: ToneKit sürümü
+      placeholder: "0.3.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Cihaz ve Android sürümü
+      placeholder: "Örn. Galaxy S23 / Android 14"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Kullanılan mod
+      options:
+        - "Efekt servisi"
+        - "Sistem yakalama"
+        - "Her ikisi"
+        - "Emin değilim"
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: Ses yolu
+      options:
+        - "Hoparlör"
+        - "Kablolu kulaklık"
+        - "Bluetooth"
+        - "Android Auto"
+        - "Diğer"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu?
+      description: Gözlenen davranışı yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Beklenen davranış
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Yeniden üretme adımları
+      placeholder: |
+        1. Uygulamayı aç
+        2. Güç butonuna bas
+        3. Sistem sesini yakala
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logcat / durum metni
+      render: shell
+    validations:
+      required: false

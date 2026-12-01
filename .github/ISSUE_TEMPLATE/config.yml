@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Kullanım kılavuzu
+    url: https://github.com/example/tonekit/blob/main/docs/USAGE.md
+    about: Önce kullanım kılavuzuna ve bilinen sınırlara göz atın.
+  - name: Güvenlik bildirimi
+    url: https://github.com/example/tonekit/security/advisories/new
+    about: Güvenlik açıkları için özel bildirim kullanın.
