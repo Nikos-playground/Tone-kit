@@ -6,7 +6,7 @@ ToneKit, Android için geliştirilen **açık kaynaklı, bağımsız ve deneysel
 [![Platform: Android](https://img.shields.io/badge/platform-Android-3DDC84.svg)](https://developer.android.com/)
 [![Durum: Deneysel](https://img.shields.io/badge/durum-deneysel-orange.svg)](docs/LIMITATIONS.md)
 
-> Satış ürünü değildir. Kod, arayüz, metinler ve presetler özgün tutulur; üçüncü taraf kapalı kaynak eklenti/binary/varlık kopyalanmaz.
+> Satış ürünü değildir. MIT lisansı ile kullanım, değiştirme, dağıtım ve ticari kullanım serbesttir; tek koşul lisans/telif bildiriminin korunmasıdır. Kod, arayüz, metinler ve presetler özgün tutulur; üçüncü taraf kapalı kaynak eklenti/binary/varlık kopyalanmaz.
 
 ## Neler yapar?
 
