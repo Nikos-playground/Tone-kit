@@ -7,6 +7,8 @@ ToneKit, Android için geliştirilen **açık kaynaklı, bağımsız ve deneysel
 [![Durum: Deneysel](https://img.shields.io/badge/durum-deneysel-orange.svg)](docs/LIMITATIONS.md)
 
 > Satış ürünü değildir. MIT lisansı ile kullanım, değiştirme, dağıtım ve ticari kullanım serbesttir; tek koşul lisans/telif bildiriminin korunmasıdır. Kod, arayüz, metinler ve presetler özgün tutulur; üçüncü taraf kapalı kaynak eklenti/binary/varlık kopyalanmaz.
+>
+> **Yapımcı:** [Nikos-playground](https://github.com/Nikos-playground) · **Depo:** [Nikos-playground/Tone-kit](https://github.com/Nikos-playground/Tone-kit)
 
 ## Neler yapar?
 
@@ -114,4 +116,8 @@ Hata bildirirken cihaz modeli, Android sürümü, ses yolu (hoparlör / Bluetoot
 
 ## Lisans
 
-MIT — ayrıntılar: [LICENSE](LICENSE).
+MIT — herkes kullanabilir, değiştirebilir, dağıtabilir ve **ticari olarak kullanabilir**. Tek koşul telif hakkı ve lisans bildiriminin korunmasıdır.
+
+- Lisans metni: [LICENSE](LICENSE)
+- Yapımcı: [Nikos-playground](https://github.com/Nikos-playground)
+- Depo: [Nikos-playground/Tone-kit](https://github.com/Nikos-playground/Tone-kit)

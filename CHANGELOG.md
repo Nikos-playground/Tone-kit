@@ -16,6 +16,7 @@ Bu proje “[Keep a Changelog](https://keepachangelog.com/tr/1.1.0/)” biçimin
 
 - Uygulama etiketi netleştirildi ve sürüm `0.3.0` olarak güncellendi.
 - README'de MIT lisansı ile kullanım, değiştirme, dağıtım ve ticari kullanımın serbest olduğu açıkça belirtildi.
+- `LICENSE` telif satırı ve README lisans bölümü yapımcı GitHub bilgisiyle netleştirildi; ticari kullanım serbestliği vurgulandı.
 - Eski geliştirme notları temizlenip `docs/HISTORY.md` altına taşındı.
 - Android README'i depo kökündeki belgelerle uyumlu hale getirildi.
 - `.gitignore` GitHub için genişletildi.
