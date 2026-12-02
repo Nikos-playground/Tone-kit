@@ -5,6 +5,7 @@ ToneKit, Android için geliştirilen **açık kaynaklı, bağımsız ve deneysel
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-green.svg)](LICENSE)
 [![Platform: Android](https://img.shields.io/badge/platform-Android-3DDC84.svg)](https://developer.android.com/)
 [![Durum: Deneysel](https://img.shields.io/badge/durum-deneysel-orange.svg)](docs/LIMITATIONS.md)
+[![Build APK](https://github.com/Nikos-playground/Tone-kit/actions/workflows/build.yml/badge.svg)](https://github.com/Nikos-playground/Tone-kit/actions/workflows/build.yml)
 
 > Satış ürünü değildir. MIT lisansı ile kullanım, değiştirme, dağıtım ve ticari kullanım serbesttir; tek koşul lisans/telif bildiriminin korunmasıdır. Kod, arayüz, metinler ve presetler özgün tutulur; üçüncü taraf kapalı kaynak eklenti/binary/varlık kopyalanmaz.
 >

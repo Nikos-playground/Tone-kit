@@ -24,6 +24,7 @@ Bu proje “[Keep a Changelog](https://keepachangelog.com/tr/1.1.0/)” biçimin
 ### Fixed
 
 - CI workflow dosyası depo köküne taşındı; `working-directory: tonekit-android` eklendi.
+- CI'daki `android-actions/setup-android` v4'e yükseltildi; SDK paketleri doğrudan kurularak Android SDK kurulum hatası giderildi.
 - Derleme talimatlarında depo dışındaki yerel araç zinciri betiklerine yapılan referanslar kaldırıldı.
 - Geçmiş belgelerdeki artık geçerli olmayan/ifade karmaşası yaratan notlar temizlendi.
 
